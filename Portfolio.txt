@@ -1,0 +1,43 @@
+Portfolio
+
+header:
+home,About Me, Experience ,Projects,Contact
+
+Home:
+#home
+
+About Me:
+Hi I'M Abivarsan R
+
+Web Developer And AI Enthusiast
+
+Final Year Student in University College of Engineering Nagercoil, I Specialize in Web Development for Designing AI Web Application in agriculture, Space,cyber Security Domain.
+
+
+
+<photo>
+
+Experience :
+
+IBM skill build internship
+
+Mit workshop
+
+niral thiruvizha hackathon
+
+Approtech internship
+
+Project:
+
+Smart Wind shield
+
+Simple Age finder using Django
+
+Message encryption using Java
+
+
+
+
+
+
+
